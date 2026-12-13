@@ -5,6 +5,9 @@ Mahasiswa Teknik Informatika di Universitas Brawijaya (FILKOM UB) yang sedang an
 ## 🛠️ Tech Stack & Tools
 * **Bahasa Pemrograman:** Python, SQL, JavaScript, TypeScript
 
+## 🔗Portofolio Link
+https://clarestarahma.github.io/portofolio/
+
 ## 💻 Featured Projects
 
 ### 1. NYC Taxi Data Analytics & Prediction
