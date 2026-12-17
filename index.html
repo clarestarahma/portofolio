@@ -1,26 +1,25 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="en">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Claresta Rahma - Portofolio</title>
+<title>Claresta Rahma | Portfolio</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/devicon/2.15.1/devicon.min.css">
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/devicon/2.15.1/devicon.min.css">
 <style>
   :root{
-    --bg:#0C0A08;
-    --bg-deep:#070605;
-    --surface:#15120E;
-    --surface-2:#1B1712;
-    --line:#2B2620;
-    --line-soft:#221D18;
-    --ink:#ECE6D9;
-    --ink-soft:#B0A491;
-    --ink-faint:#7B7264;
-    --gold:#C9A24B;
-    --gold-dim:#8C7639;
-    --gold-soft:rgba(201,162,75,0.10);
+    --bg:#F7F8FA;
+    --bg-deep:#FFFFFF;
+    --surface:#FFFFFF;
+    --surface-2:#F1F4F8;
+    --line:#E2E7EE;
+    --line-soft:#E9EDF2;
+    --ink:#202938;
+    --ink-soft:#596579;
+    --ink-faint:#788397;
+    --gold:#3567B7;
+    --gold-dim:#9AB5DF;
+    --gold-soft:rgba(53,103,183,0.08);
     --max:1060px;
   }
   *{box-sizing:border-box;}
@@ -31,12 +30,14 @@
       radial-gradient(ellipse 900px 500px at 15% -10%, rgba(201,162,75,0.06), transparent 60%),
       var(--bg);
     color:var(--ink);
-    font-family:'IBM Plex Sans', sans-serif;
+    font-family: 'DM Sans', sans-serif;
     line-height:1.6;
     -webkit-font-smoothing:antialiased;
   }
   h1,h2,h3{
-    font-family:'Fraunces', serif;
+    font-family: 'Manrope', sans-serif;
+    font-weight: 700;
+    letter-spacing: -0.035em;
     margin:0;
     font-weight:500;
     letter-spacing:-0.01em;
@@ -54,19 +55,46 @@
   /* header */
   header{
     position:sticky; top:0; z-index:20;
-    background:rgba(12,10,8,0.85);
+    background:rgba(255,255,255,0.92);
     backdrop-filter:blur(8px);
     border-bottom:1px solid var(--line-soft);
   }
-  .nav{display:flex; align-items:center; justify-content:space-between; padding:20px 0;}
-  .nav-name{font-family:'Fraunces', serif; font-size:16px; letter-spacing:0.02em; color:var(--ink);}
-  .nav-links{display:flex; gap:32px; font-size:13.5px;}
-  .nav-links a{text-decoration:none; color:var(--ink-soft); transition:color .25s;}
-  .nav-links a:hover{color:var(--gold);}
+.nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 20px 0;
+}
+
+.nav-name {
+    font-family: 'Manrope', sans-serif;
+    font-size: 17px;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--ink);
+}
+
+.nav-links {
+    display: flex;
+    gap: 32px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    font-weight: 500;
+}
+
+.nav-links a {
+    text-decoration: none;
+    color: var(--ink-soft);
+    transition: color .25s;
+}
+
+.nav-links a:hover {
+    color: var(--gold);
+}
 
   /* hero */
   .hero{
-    padding:110px 0 80px;
+    padding:96px 0 76px;
     display:grid;
     grid-template-columns:1.25fr 1fr;
     gap:56px;
@@ -86,16 +114,16 @@
   .hero-cta{margin-top:34px; display:flex; gap:14px; flex-wrap:wrap;}
   .btn{
     display:inline-block; padding:12px 22px; font-size:13.5px; font-weight:500;
-    text-decoration:none; border:1px solid var(--gold-dim); border-radius:1px;
+    text-decoration:none; border:1px solid var(--gold-dim); border-radius:6px;
     letter-spacing:0.02em; transition:all .25s;
   }
-  .btn.solid{background:var(--gold); color:var(--bg-deep); border-color:var(--gold);}
+  .btn.solid{background:var(--gold); color:#FFFFFF; border-color:var(--gold);}
   .btn.solid:hover{background:transparent; color:var(--gold);}
-  .btn.outline{color:var(--ink-soft); border-color:var(--line);}
+  .btn.outline{color:var(--ink); border-color:var(--line);}
   .btn.outline:hover{border-color:var(--gold); color:var(--gold);}
 
   .trace-box{
-    border:1px solid var(--line); background:var(--surface);
+    border:1px solid var(--line); background:var(--surface); border-radius:12px;
     padding:24px; position:relative; height:270px;
   }
   .trace-box .label{font-size:10.5px; color:var(--ink-faint); display:flex; justify-content:space-between; margin-bottom:14px; letter-spacing:0.05em;}
@@ -107,7 +135,7 @@
 
   section{padding:80px 0; border-bottom:1px solid var(--line-soft);}
   .kicker{font-size:12px; color:var(--ink-faint); margin-bottom:12px; letter-spacing:0.08em;}
-  .sec-title{font-size:30px; font-weight:500; margin-bottom:40px; color:var(--ink);}
+  .sec-title{font-size:28px; font-weight:500; margin-bottom:40px; color:var(--ink);}
 
   .about-grid{display:grid; grid-template-columns:1fr 1fr; gap:48px;}
   .about-grid p{color:var(--ink-soft); font-size:15.5px; max-width:56ch; font-weight:300;}
@@ -132,14 +160,14 @@
     padding:18px 0; border-bottom:1px solid var(--line-soft);
     font-size:15.5px;
   }
-  .proj-index-row .p-name{font-family:'Fraunces', serif; font-weight:500; color:var(--ink);}
+  .proj-index-row .p-name{font-family: 'DM Sans', sans-serif; font-weight:500; color:var(--ink);}
   .proj-index-row .p-meta{font-size:12px; color:var(--ink-faint);}
 
   .feature{
-    border:1px solid var(--line); background:var(--surface); padding:44px;
+    border:1px solid var(--line); background:var(--surface); border-radius:12px; padding:36px; border-radius:12px; box-shadow:0 8px 28px rgba(25,45,75,0.04);
     position:relative;
   }
-  .feature.dim{background:var(--bg-deep);}
+  .feature.dim{background:var(--surface-2);}
   .feature-top{
     display:flex; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; gap:16px;
     margin-bottom:8px;
@@ -155,20 +183,20 @@
   .feature-desc{color:var(--ink-soft); font-size:15px; max-width:70ch; margin-bottom:30px; font-weight:300;}
 
   .goal{margin-bottom:28px; padding-left:20px; border-left:2px solid var(--gold-dim);}
-  .goal h4{font-size:15.5px; font-weight:600; margin-bottom:8px; color:var(--ink); font-family:'IBM Plex Sans', sans-serif;}
+  .goal h4{font-size:15.5px; font-weight:600; margin-bottom:8px; color:var(--ink); font-family: 'DM Sans', sans-serif;}
   .goal p{margin:0 0 12px; color:var(--ink-soft); font-size:14.5px; max-width:66ch; font-weight:300;}
   .metric-row{display:flex; gap:16px; flex-wrap:wrap;}
   .metric{
-    border:1px dashed var(--line); background:var(--bg-deep); padding:11px 15px;
+    border:1px dashed var(--line); background:var(--surface-2); padding:11px 15px;
     font-size:13px; min-width:160px;
   }
   .metric .k{color:var(--ink-faint); font-size:10.5px; display:block; margin-bottom:5px; letter-spacing:0.04em;}
 
   .chart-slot{
-    border:1px dashed var(--line); background:var(--bg-deep);
-    height:170px; display:flex; align-items:center; justify-content:center;
-    font-size:12.5px; color:var(--ink-faint); text-align:center; padding:14px;
-    margin-top:10px;
+    border:1px solid var(--line); background:var(--surface-2);
+    min-height:0; height:auto; display:block;
+    font-size:12.5px; color:var(--ink-faint); text-align:center;
+    padding:8px; margin-top:10px; border-radius:10px;
   }
   .chart-grid{display:grid; grid-template-columns:1fr 1fr; gap:16px; margin:26px 0 32px;}
 
@@ -188,7 +216,7 @@
   .contact-grid{display:grid; grid-template-columns:1fr 1fr; gap:48px;}
   .contact-item{padding:20px 0; border-bottom:1px solid var(--line-soft);}
   .contact-item .k{font-size:11.5px; color:var(--ink-faint); display:block; margin-bottom:8px; letter-spacing:0.04em;}
-  .contact-item a, .contact-item span{font-size:16.5px; font-family:'Fraunces', serif; color:var(--ink);}
+  .contact-item a, .contact-item span{font-size:16.5px; font-family: 'DM Sans', sans-serif; color:var(--ink);}
   .contact-item a:hover{color:var(--gold);}
 
   .chart-grid {
@@ -200,16 +228,24 @@
 
   .chart-slot {
     width: 100%;
-    overflow: hidden;
-    border-radius: 8px; /* Opsional: membuat sudut kotak melengkung */
-    background: var(--surface-2); /* Opsional: warna background jika gambar belum dimuat */
+    overflow: visible;
+    border-radius:10px;
+    background: var(--surface-2);
   }
 
   .chart-slot img {
     width: 100%;
     height: auto;
+    max-height: 420px;
     display: block;
-    object-fit: cover; 
+    object-fit: contain;
+    object-position: center;
+    border-radius:6px;
+  }
+
+  .project-gallery { margin-top:24px; }
+  .project-gallery > div > div:first-child {
+    font-size:12.5px; color:var(--ink-faint); margin-bottom:6px;
   }
 
   footer{padding:36px 0; text-align:center; font-size:12px; color:var(--ink-faint);}
@@ -228,9 +264,9 @@
   <div class="wrap nav">
     <div class="nav-name">Claresta Rahma</div>
     <nav class="nav-links">
-      <a href="#about">Tentang</a>
-      <a href="#projects">Proyek</a>
-      <a href="#contact">Kontak</a>
+      <a href="#about">About</a>
+      <a href="#projects">Projects</a>
+      <a href="#contact">Contact</a>
     </nav>
   </div>
 </header>
@@ -238,23 +274,23 @@
 <section class="hero wrap" style="border-top:none;">
   <div style="grid-column: 1 / -1; flex: 1; width: 100%; max-width: 100%;">
     <h1>Claresta Rahma</h1>
-    <div class="role">Mahasiswa Teknik Informatika — Peminat Data & Sistem Cerdas</div>
+    <div class="role">Informatics Engineering Student | Data & Intelligent Systems</div>
     <!-- Tambahan max-width: 100% agar garis putus-putus dan teks memanjang -->
-    <p class="bio ph" style="max-width: 100%;">Mahasiswa Teknik Informatika di Universitas Brawijaya yang berfokus pada pengembangan Data Engineering dan Machine Learning. Memiliki pengalaman dalam merancang pipeline ETL dari hulu ke hilir, pemodelan prediktif, serta integrasi AI dan infrastruktur database. Saat ini antusias mengeksplorasi pengembangan sistem cerdas dan arsitektur data yang skalabel.</p>
+    <p class="bio ph" style="max-width: 100%;">An Informatics Engineering student at Universitas Brawijaya focused on Data Engineering and Machine Learning. Experienced in building end-to-end ETL pipelines, predictive models, and integrating AI with database infrastructure. Currently exploring intelligent systems and scalable data architectures.</p>
     <div class="hero-cta">
-      <a class="btn solid" href="#projects">Lihat Proyek</a>
-      <a class="btn outline" href="#contact">Hubungi Saya</a>
+      <a class="btn solid" href="#projects">Explore Projects</a>
+      <a class="btn outline" href="#contact">Contact</a>
     </div>
   </div>
 </section>
 
 <section id="about" class="wrap">
-  <div class="kicker mono">01 — TENTANG</div>
-  <h2 class="sec-title">Latar Belakang</h2>
+  <div class="kicker mono">01 — ABOUT</div>
+  <h2 class="sec-title">About Me</h2>
   <div class="about-grid">
-    <p class="ph">Saya mahasiswa Teknik Informatika Universitas Brawijaya yang sedang antusias mengeksplorasi ranah Data Engineering dan Machine Learning. Saat ini saya fokus mempelajari fundamental pengolahan data dan pemodelan prediktif, dengan target ke depan bisa ikut merancang sistem cerdas secara utuh.</p>
+    <p>I am an Informatics Engineering student at Universitas Brawijaya interested in Data Engineering and Machine Learning. I am currently strengthening my foundations in data processing and predictive modeling, with the goal of building intelligent systems end to end.</p>
     <div>
-      <div class="stack-label">Tools &amp; Bahasa Pemrograman</div>
+      <div class="stack-label">Tools &amp; Programming Languages</div>
       <div class="stack-grid">
         <div class="stack-chip"><i class="devicon-python-plain colored"></i> Python</div>
         <div class="stack-chip"><i class="devicon-postgresql-plain colored"></i> SQL</div>
@@ -266,17 +302,33 @@
 </section>
 
 <section id="projects" class="wrap">
-  <div class="kicker mono">02 — PROYEK</div>
-  <h2 class="sec-title">Proyek Terpilih</h2>
+  <div class="kicker mono">02 — PROJECTS</div>
+  <h2 class="sec-title">Selected Projects</h2>
 
-  <div class="proj-index">
-    <div class="proj-index-row">
-      <span class="p-name">NYC Taxi — Zona Menguntungkan &amp; Prediksi Trip Berbasis Cuaca</span>
-      <span class="p-meta mono">Jan–Apr 2025 · Selesai</span>
+  <!-- PROJECT 2: STRIXINDEX -->
+  <div class="feature dim">
+    <div class="feature-top">
+      <h3>Strixindex — AI Research Assistant</h3>
+      <span class="badge">COMPLETED</span>
     </div>
-    <div class="proj-index-row">
-      <span class="p-name ph">[Nama proyek 2]</span>
-      <span class="p-meta mono">Sedang Dikerjakan</span>
+    <div class="feature-meta mono ph">Feb 2026 — Oct 2026 · Team of 3 · AI &amp; Data Engineer &amp; Infrastructure</div>
+    <p class="wip-body ph">An AI-powered academic research platform built on the OpenAlex dataset. My main contributions included developing an ETL pipeline in Python and designing the PostgreSQL database architecture to prepare scholarly literature data.</p>
+    <div class="feature-links">
+      <a class="btn solid" href="https://strixindex.com/" target="_blank">Visit Website</a>
+    </div>
+    <div class="chart-grid project-gallery">
+      <div>
+        <div>Landing Page</div>
+        <div class="chart-slot"><img src="assets/landing.png" alt="Strixindex landing page"></div>
+      </div>
+      <div>
+        <div>AI Research Chatbot</div>
+        <div class="chart-slot"><img src="assets/chatbot.png" alt="Strixindex AI research chatbot"></div>
+      </div>
+      <div>
+        <div>MCP Server Integration</div>
+        <div class="chart-slot"><img src="assets/mcp.png" alt="Strixindex MCP server integration"></div>
+      </div>
     </div>
   </div>
 
@@ -284,101 +336,89 @@
   <div class="feature" style="margin-bottom:32px;">
     <div class="feature-top">
       <h3>NYC Taxi Data Analysis</h3>
-      <span class="badge">SELESAI</span>
+      <span class="badge">COMPLETED</span>
     </div>
     <div class="feature-meta mono">
-      Periode: Jan–Apr 2025 &nbsp;·&nbsp; Tim: 5 orang &nbsp;·&nbsp; Repo: github.com/clarestarahma/nyc-taxi
+      Period: Jan–Apr 2025 &nbsp;·&nbsp; Team: 5 members &nbsp;·&nbsp; Repository: github.com/clarestarahma/nyc-taxi
     </div>
     <p class="feature-desc">
-      Analisis operasional dan lingkungan terhadap layanan Yellow &amp; Green Taxi NYC. Proyek ini menggabungkan
-      data resmi NYC TLC dengan data cuaca historis dari Open-Meteo API untuk menjawab dua pertanyaan:
-      zona mana yang paling menguntungkan bagi pengemudi, dan bagaimana cuaca memengaruhi jumlah serta durasi perjalanan.
+      An operational and environmental analysis of NYC Yellow and Green Taxi services. This project combines
+      official NYC TLC data with historical weather data from the Open-Meteo API to answer two questions:
+      which pickup zones are most profitable for drivers, and how weather affects trip volume and duration.
     </p>
 
     <div class="goal">
-      <h4>Tujuan 1 — Zona Operasi Paling Menguntungkan</h4>
-      <p>Menganalisis total revenue, rata-rata fare, dan rata-rata tip per zona pickup untuk Yellow Taxi dan Green Taxi secara terpisah.</p>
+      <h4>Goal 1 — Most Profitable Pickup Zones</h4>
+      <p>Analyze total revenue, average fare, and average tip by pickup zone, comparing Yellow Taxi and Green Taxi separately.</p>
       <div class="metric-row">
-        <div class="metric"><span class="k">TOP ZONA (YELLOW)</span><span class="ph">JFK Airport</span></div>
-        <div class="metric"><span class="k">TOP ZONA (GREEN)</span><span class="ph">East Harlem North</span></div>
-        <div class="metric"><span class="k">RATA-RATA FARE TERTINGGI</span><span class="ph">$99.60 (Green Taxi)</span></div>
-        <div class="metric"><span class="k">RATA-RATA TIP TERTINGGI</span><span class="ph">$25.00 (Green Taxi)</span></div>
+        <div class="metric"><span class="k">TOP ZONE (YELLOW)</span><span>JFK Airport</span></div>
+        <div class="metric"><span class="k">TOP ZONE (GREEN)</span><span>East Harlem North</span></div>
+        <div class="metric"><span class="k">HIGHEST AVERAGE FARE</span><span>$99.60 (Green Taxi)</span></div>
+        <div class="metric"><span class="k">HIGHEST AVERAGE TIP</span><span>$25.00 (Green Taxi)</span></div>
       </div>
     </div>
 
     <div class="goal">
-      <h4>Tujuan 2 — Pengaruh Cuaca terhadap Trip &amp; Prediksi ML</h4>
-      <p>Menggabungkan data TLC dengan data cuaca harian (suhu, curah hujan, kecepatan angin) untuk menganalisis korelasi terhadap jumlah trip dan durasi, serta membangun model prediksi jumlah trip.</p>
+      <h4>Goal 2 — Weather Impact on Trips &amp; ML Prediction</h4>
+      <p>Combine TLC data with daily weather data (temperature, rainfall, and wind speed) to analyze relationships with trip volume and duration, and build a trip-volume prediction model.</p>
       <div class="metric-row">
-        <div class="metric"><span class="k">KORELASI HUJAN → JUMLAH TRIP</span><span class="ph">Trip tertinggi saat tidak hujan (114.564), turun menjadi 17.299 saat hujan lebat</span></div>
-        <div class="metric"><span class="k">MODEL ML</span><span class="ph">Random Forest Regressor</span></div>
-        <div class="metric"><span class="k">AKURASI / ERROR MODEL</span><span class="ph">MAE 11,51 · R² Score 0,923</span></div>
-        <div class="metric"><span class="k">INSIGHT UTAMA</span><span class="ph">Cuaca berpengaruh, tapi jam pickup & aktivitas harian tetap dominan</span></div>
+        <div class="metric"><span class="k">RAINFALL → TRIP VOLUME</span><span>Trip volume was highest on dry days (114,564) and fell to 17,299 during heavy rain.</span></div>
+        <div class="metric"><span class="k">ML MODEL</span><span>Random Forest Regressor</span></div>
+        <div class="metric"><span class="k">MODEL ERROR</span><span>MAE 11.51 · R² Score 0.923</span></div>
+        <div class="metric"><span class="k">KEY INSIGHT</span><span>Weather has an effect, but pickup time and daily activity remain the dominant factors.</span></div>
       </div>
     </div>
 
     <div class="chart-grid">
       <div>
-        <div style="font-size:12.5px; color:var(--ink-faint); margin-bottom:6px;">Revenue per Zona Pickup</div>
+        <div style="font-size:12.5px; color:var(--ink-faint); margin-bottom:6px;">Revenue by Pickup Zone</div>
         <div class="chart-slot ph">
-          <img src="assets/1.png" alt="Halaman Revenue per Zona Pick up" style="width: 100%; height: auto;">
+          <img src="assets/1.png" alt="Revenue by pickup zone" style="width: 100%; height: auto;">
         </div>
       </div>
       <div>
-        <div style="font-size:12.5px; color:var(--ink-faint); margin-bottom:6px;">Pengaruh Cuaca</div>
+        <div style="font-size:12.5px; color:var(--ink-faint); margin-bottom:6px;">Weather Impact</div>
         <div class="chart-slot ph">
-          <img src="assets/2.png" alt="Halaman Pengaruh Cuaca" style="width: 100%; height: auto;">
+          <img src="assets/2.png" alt="Weather impact analysis" style="width: 100%; height: auto;">
         </div>
       </div>
       <div>
-        <div style="font-size:12.5px; color:var(--ink-faint); margin-bottom:6px;">Prediksi Jumlah Trip</div>
+        <div style="font-size:12.5px; color:var(--ink-faint); margin-bottom:6px;">Trip Volume Prediction</div>
         <div class="chart-slot ph">
-          <img src="assets/2.png" alt="Halaman Prediksi" style="width: 100%; height: auto;">
+          <img src="assets/2.png" alt="Trip volume prediction dashboard" style="width: 100%; height: auto;">
         </div>
       </div>
     </div>
 
-    <div style="font-size:12.5px; color:var(--ink-faint); margin-bottom:8px;">Dataset yang digunakan</div>
+    <div style="font-size:12.5px; color:var(--ink-faint); margin-bottom:8px;">Datasets Used</div>
     <table class="dataset">
-      <tr><th>Dataset</th><th>Periode</th><th>Format</th><th>Sumber</th></tr>
+      <tr><th>Dataset</th><th>Period</th><th>Format</th><th>Source</th></tr>
       <tr><td>Yellow Taxi Trip Records</td><td>Jan–Apr 2025</td><td>Parquet</td><td>NYC TLC</td></tr>
       <tr><td>Green Taxi Trip Records</td><td>Jan–Apr 2025</td><td>Parquet</td><td>NYC TLC</td></tr>
-      <tr><td>NYC Taxi Zone Lookup</td><td>Statis</td><td>CSV</td><td>NYC TLC</td></tr>
-      <tr><td>NYC Taxi Zones</td><td>Statis</td><td>GeoJSON</td><td>NYC Open Data</td></tr>
+      <tr><td>NYC Taxi Zone Lookup</td><td>Static</td><td>CSV</td><td>NYC TLC</td></tr>
+      <tr><td>NYC Taxi Zones</td><td>Static</td><td>GeoJSON</td><td>NYC Open Data</td></tr>
       <tr><td>Open-Meteo Historical Weather</td><td>Jan–Apr 2025</td><td>JSON/API</td><td>open-meteo.com</td></tr>
     </table>
 
     <div class="feature-links">
-      <a class="btn solid" href="https://github.com/clarestarahma/nyc-taxi" target="_blank">Lihat Repositori</a>
+      <a class="btn solid" href="https://github.com/clarestarahma/nyc-taxi" target="_blank">View Repository</a>
     </div>
-    <div class="team-note ph">Tim: 5 Orang | Peran: Project Lead &amp; Data Architect. Bertanggung jawab memimpin alur proyek, merancang arsitektur, serta menangani <i>data ingestion</i> dan pembersihan data (<i>data cleaning</i>).</div>
-  </div>
-
-  <!-- PROJECT 2: IN PROGRESS -->
-  <div class="feature dim">
-    <div class="feature-top">
-      <h3 class="ph">Strixindex — AI Research Assistant</h3>
-      <span class="badge wip">SEDANG DIKERJAKAN</span>
-    </div>
-    <div class="feature-meta mono ph">Feb 2026 — Sekarang · Tim (3 Orang) · AI &amp; Data Engineer & Infrastruktur</div>
-    <p class="wip-body ph">Platform riset akademik AI berbasis dataset OpenAlex. Fokus utama saya adalah membangun <i>pipeline</i> ETL menggunakan TypeScript dan merancang arsitektur database dengan PostgreSQL untuk menyiapkan data literatur.</p>
-    <div class="progress-bar"><div class="progress-fill" style="width: 75%;"></div></div>
-    <div style="font-size:11.5px; color:var(--ink-faint);">Progres — <span class="ph">50%</span></div>
+    <div class="team-note">Team: 5 members | Role: Project Lead &amp; Data Architect. Led the project workflow, designed the architecture, and handled <i>data ingestion</i> and data cleaning.</div>
   </div>
 </section>
 
 <section id="contact" class="wrap">
-  <div class="kicker mono">03 — KONTAK</div>
-  <h2 class="sec-title">Hubungi Saya</h2>
+  <div class="kicker mono">03 — CONTACT</div>
+  <h2 class="sec-title">Contact</h2>
   <div class="contact-grid">
     <div>
       <div class="contact-item">
         <span class="k">EMAIL</span>
-        <a href="mailto:email@contoh.com" class="ph">clarestarahma@student.ub.ac.id</a>
+        <a href="mailto:email@contoh.com">clarestarahma@student.ub.ac.id</a>
       </div>
       <div class="contact-item">
         <span class="k">LINKEDIN</span>
-        <a href="#" class="ph">linkedin.com/in/clarestarahma</a>
+        <a href="#">linkedin.com/in/clarestarahma</a>
       </div>
     </div>
     <div>
@@ -387,15 +427,15 @@
         <a href="https://github.com/clarestarahma" target="_blank">github.com/clarestarahma</a>
       </div>
       <div class="contact-item">
-        <span class="k">LOKASI</span>
-        <span class="ph">Malang, Indonesia</span>
+        <span class="k">LOCATION</span>
+        <span>Malang, Indonesia</span>
       </div>
     </div>
   </div>
 </section>
 
 <footer>
-  © 2025 Claresta Rahma
+  © 2026 Claresta Rahma
 </footer>
 
 </body>
